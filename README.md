@@ -6,6 +6,7 @@
 <p align="center">
 <a href="https://github.com/realBritakee/fallout-power-armor-reforged"><img src="https://img.shields.io/badge/Source-GitHub-2d2d2d?style=for-the-badge&logo=github&logoColor=181717&labelColor=dddddd" alt="Source"></a>
 <a href="https://github.com/realBritakee/fallout-power-armor-reforged/issues"><img src="https://img.shields.io/badge/Report-Bugs-2d2d2d?style=for-the-badge&logo=github&logoColor=181717&labelColor=dddddd" alt="Report bugs"></a>
+<a href="https://www.curseforge.com/minecraft/mc-mods/fallout-power-armor-reforged"><img src="https://img.shields.io/badge/Download-CurseForge-2d2d2d?style=for-the-badge&logo=curseforge&logoColor=f16436&labelColor=dddddd" alt="CurseForge"></a>
 <a href="https://www.curseforge.com/minecraft/mc-mods/fallout-inspired-power-amor"><img src="https://img.shields.io/badge/Assets-FIPA-2d2d2d?style=for-the-badge&logo=curseforge&logoColor=f16436&labelColor=dddddd" alt="Assets from FIPA"></a>
 </p>
 
@@ -40,7 +41,7 @@ This is a **new mod with new code**, not a copy or a port of FIPA. It is an earl
 
 ## Installation
 
-- Download the jar and place it in your `mods` folder.
+- Download the jar from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fallout-power-armor-reforged) and place it in your `mods` folder.
 - Install Minecraft 1.20.1 with Forge 47 or newer. No other mod is needed.
 - Start the game. The armor is in the creative tab *Fallout Power Armor*.
 
